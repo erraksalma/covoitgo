@@ -1,0 +1,1 @@
+</main><footer class="mt-12 bg-white border-t"><p class="max-w-6xl mx-auto px-5 py-6 text-sm text-slate-500">© <?=date('Y')?> CovoitGo</p></footer></body></html>

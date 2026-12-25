@@ -1,0 +1,1 @@
+module.exports={content:["./index.php","./pages/**/*.php","./includes/**/*.php","./traitements/**/*.php"],theme:{extend:{}},plugins:[]};
